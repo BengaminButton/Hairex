@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.db
+*.sqlite3
+*.env
+.env
+venv/
+build/
+dist/
+*.egg-info/
+modules/HairexDirBuster
+modules/HairexVulnScanner
+modules/HairexSQLInjector
+modules/HairexFuzzer

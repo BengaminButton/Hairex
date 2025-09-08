@@ -1,0 +1,7 @@
+rich
+requests
+scapy
+colorama
+tqdm
+beautifulsoup4
+dnspython
